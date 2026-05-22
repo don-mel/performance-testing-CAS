@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Test Plan">
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
+    </TestPlan>
+    <hashTree>
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+        <collectionProp name="Arguments.arguments">
+          <elementProp name="BASE_URL_1" elementType="Argument">
+            <stringProp name="Argument.name">BASE_URL_1</stringProp>
+            <stringProp name="Argument.value">prepodunitrack.cas.eskom.co.za</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="uploadFilePath" elementType="Argument">
+            <stringProp name="Argument.name">uploadFilePath</stringProp>
+            <stringProp name="Argument.value">C:/Users/User/Documents/Performance/cas_scripts/BP2/sampling_info.txt</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+        </collectionProp>
+      </Arguments>
+      <hashTree/>
+      <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager">
+        <collectionProp name="HeaderManager.headers">
+          <elementProp name="" elementType="Header">
+            <stringProp name="Header.name">Accept</stringProp>
+            <stringProp name="Header.value">application/json</stringProp>
+          </elementProp>
+          <elementProp name="" elementType="Header">
+            <stringProp name="Header.name">Content-Type</stringProp>
+            <stringProp name="Header.value">application/json</stringProp>
+          </elementProp>
+          <elementProp name="" elementType="Header">
+            <stringProp name="Header.name">Authorization</stringProp>
+            <stringProp name="Header.value">Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJxYkIxbDRjUTJoU1lDT2FYTjhvOHNHVXZoUFY1NGNpNWRzU09DV3VJVkRzIn0.eyJleHAiOjE3NzU1MDI4MDQsImlhdCI6MTc3NTQ3MDQwNCwianRpIjoib25ydHJvOjk4NzhkZGNlLTY5YjUtZGY0MC1mN2I3LTI3YTAwY2M2MmI0NSIsImlzcyI6Imh0dHBzOi8va2V5Y2xvYWtwcmVwcm9kLmNhcy5lc2tvbS5jby56YS9yZWFsbXMvVW5pVHJhY2siLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiNjg5ODAxZDYtZDIzMC00Y2Y0LTk5ZTEtNDk2NmQ5NDVjNGI0IiwidHlwIjoiQmVhcmVyIiwiYXpwIjoidGhpbmd3b3J4Iiwic2lkIjoiYzc4ZjBlZTYtMjg4Mi00ZTAzLWJlOTctZjM4YTViOGRjNmRiIiwiYWNyIjoiMSIsImFsbG93ZWQtb3JpZ2lucyI6WyIqIiwiaHR0cHM6Ly9wcmVwcm9kdW5pdHJhY2suY2FzLmVza29tLmNvLnphL1RoaW5nd29yeC8qIl0sInJlc291cmNlX2FjY2VzcyI6eyJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6InJvbGUgb3BlbmlkIGVtYWlsIHByb2ZpbGUiLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsInJvbGUiOlsiZGVmYXVsdC1yb2xlcy11bml0cmFjayIsIk1pbmVBZG1pbiIsIm9mZmxpbmVfYWNjZXNzIiwidW1hX2F1dGhvcml6YXRpb24iLCJkZWZhdWx0LXJvbGVzLXVuaXRyYWNrIiwiTWluZUFkbWluIiwib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiJdLCJuYW1lIjoiTktTIE1pbmVBZG1pbiIsInByZWZlcnJlZF91c2VybmFtZSI6Im1pbmVhZG1pbm4wMDEiLCJnaXZlbl9uYW1lIjoiTktTIiwiZmFtaWx5X25hbWUiOiJNaW5lQWRtaW4iLCJlbWFpbCI6ImludmFsaWRAaW52YWxpZC5jby56YSIsInVzZXJuYW1lIjoibWluZWFkbWlubjAwMSJ9.ojW-crvaMFxxbURB4FHTBEmYh75eUthD1t_TMpuOrokozepp-shyJWwu1TGfH2VEFeDfEN0uunmvNTJefO7fkqa4ECJmFF_tdzqsKr-JxpeZxJubmVTAJNMAodVF3NMSOE6w5BsGcJC5DOQj0nixcY51xISlTol-T41-gVeceQONs3-MEKZJpm2TS2lMtQbz-_MJX4kkuufvVRCiULs1DQ473MEbHHJX605E064Un2KBE7Cjk-o-e32TaiGS82aYL5_0H8wTRhED2aXr2EArCMgPQUB3FmFAQWK6VHTSpWG11u84fjaD5QQ8V_pThocSl8pCFhmRjXrrN-IjizeFsQ</stringProp>
+          </elementProp>
+          <elementProp name="" elementType="Header">
+            <stringProp name="Header.name">X-Requested-With</stringProp>
+            <stringProp name="Header.value">XMLHttpRequest</stringProp>
+          </elementProp>
+          <elementProp name="" elementType="Header">
+            <stringProp name="Header.name">X-XSRF-TOKEN</stringProp>
+            <stringProp name="Header.value">TW9kdWxlLlN0b2NrcGlsZS5NYW5hZ2VtZW50LkNvbnRhaW5lZE1hc2h1cC9NYXNodXBz/b64</stringProp>
+          </elementProp>
+          <elementProp name="" elementType="Header">
+            <stringProp name="Header.name">Accept</stringProp>
+            <stringProp name="Header.value">*/*</stringProp>
+          </elementProp>
+        </collectionProp>
+      </HeaderManager>
+      <hashTree/>
+      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager">
+        <collectionProp name="CookieManager.cookies"/>
+        <boolProp name="CookieManager.clearEachIteration">true</boolProp>
+        <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
+      </CookieManager>
+      <hashTree/>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Thread Group" enabled="true">
+        <intProp name="ThreadGroup.num_threads">1</intProp>
+        <intProp name="ThreadGroup.ramp_time">1</intProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller">
+          <stringProp name="LoopController.loops">1</stringProp>
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+        </elementProp>
+      </ThreadGroup>
+      <hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Session Init (GET ThingWorx)">
+          <stringProp name="HTTPSampler.domain">preprodunitrack.cas.eskom.co.za</stringProp>
+          <stringProp name="HTTPSampler.protocol">https</stringProp>
+          <stringProp name="HTTPSampler.path">/Thingworx/Resources/EntityServices/Things</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.BROWSER_COMPATIBLE_MULTIPART">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+            <collectionProp name="Arguments.arguments"/>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="File Upload">
+          <stringProp name="HTTPSampler.domain">preprodunitrack.cas.eskom.co.za</stringProp>
+          <stringProp name="HTTPSampler.protocol">https</stringProp>
+          <stringProp name="HTTPSampler.path">/Thingworx/FileRepositoryUploader</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">true</boolProp>
+          <boolProp name="HTTPSampler.BROWSER_COMPATIBLE_MULTIPART">true</boolProp>
+          <elementProp name="HTTPsampler.Files" elementType="HTTPFileArgs">
+            <collectionProp name="HTTPFileArgs.files">
+              <elementProp name="C:/Users/User/Documents/Performance/cas_scripts/BP2/sampling_info.txt" elementType="HTTPFileArg">
+                <stringProp name="File.mimetype">application/octet-stream</stringProp>
+                <stringProp name="File.path">C:/Users/User/Documents/Performance/cas_scripts/BP2/sampling_info.txt</stringProp>
+                <stringProp name="File.paramname">File</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="upload-path" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">/Core.User.Repository/mineadmin001/TempUpload/</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+                <boolProp name="HTTPArgument.use_equals">true</boolProp>
+                <stringProp name="Argument.name">upload-path</stringProp>
+              </elementProp>
+              <elementProp name="upload-repository" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">Core.Repository</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+                <boolProp name="HTTPArgument.use_equals">true</boolProp>
+                <stringProp name="Argument.name">upload-repository</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Update_sampling_info">
+          <stringProp name="HTTPSampler.domain">preprodunitrack.cas.eskom.co.za</stringProp>
+          <stringProp name="HTTPSampler.protocol">https</stringProp>
+          <stringProp name="HTTPSampler.path">/Thingworx/Things/Module.Stockpile.Orchestration.Services/Services/UpdateSamplingInfo</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.BROWSER_COMPATIBLE_MULTIPART">true</boolProp>
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+  &quot;DriverNotified&quot;: true,&#xd;
+  &quot;NotificationTimestamp&quot;: &quot;${NotificationTimestamp}&quot;,&#xd;
+  &quot;TrackingCompanyName&quot;: &quot;SMI Coal Services (Pty) Ltd&quot;,&#xd;
+  &quot;Collected&quot;: true,&#xd;
+  &quot;SampleMass&quot;: 500,&#xd;
+  &quot;NoOfBags&quot;: 500,&#xd;
+  &quot;SampleID&quot;: &quot;PPD 01/04/2026 B Sample ${__Random(1,100,)}&quot;,&#xd;
+  &quot;DriverName&quot;: &quot;Performance one&quot;,&#xd;
+  &quot;StockpileId&quot;: &quot;PPD 01/04/2026 B&quot;,&#xd;
+  &quot;InformationTimestamp&quot;: &quot;${InformationTimestamp}&quot;,&#xd;
+  &quot;TransportRepName&quot;: &quot;Performance one&quot;,&#xd;
+  &quot;NominatedLab&quot;: &quot;SABS Commercial SOC Ltd- Limestone&quot;,&#xd;
+  &quot;MonitorName&quot;: &quot;Spile Monitor&quot;,&#xd;
+  &quot;SampleCheckList&quot;: &quot;${fullUploadPath}&quot;,&#xd;
+  &quot;filePresent&quot;:&quot;/Thingworx/FileRepositories/Core.Repository/Module.Stockpile.Repository/PPD01042026B/SampleCheckList/SampleCheckList_sampling_info.txt&quot;,&#xd;
+  &quot;file&quot;: &quot;${dynamicFileName}&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+        </HTTPSamplerProxy>
+        <hashTree/>
+        <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="JSR223 PreProcessor">
+          <stringProp name="cacheKey">true</stringProp>
+          <stringProp name="filename"></stringProp>
+          <stringProp name="parameters"></stringProp>
+          <stringProp name="script">import java.time.Instant
+import java.time.format.DateTimeFormatter
+import java.time.LocalDateTime
+
+// Generate millisecond timestamps (44 seconds difference)
+def notificationTime = Instant.now().toEpochMilli()
+def informationTime = notificationTime + 44000  // 44,000 ms = 44 seconds
+
+// Generate readable timestamp for filenames (YYYYMMDD_HHMMSS)
+def dateTimeFormatter = DateTimeFormatter.ofPattern(&quot;yyyyMMdd_HHmmss&quot;)
+def now = LocalDateTime.now()
+def timestampStr = now.format(dateTimeFormatter)
+
+// Set timestamp variables
+vars.put(&quot;NotificationTimestamp&quot;, notificationTime.toString())
+vars.put(&quot;InformationTimestamp&quot;, informationTime.toString())
+
+// Generate unique filename with timestamp
+def uploadFilePath = vars.get(&quot;uploadFilePath&quot;) ?: &quot;C:/Users/User/Documents/Performance/cas_scripts/BP2/sampling_info.txt&quot;
+def file = new File(uploadFilePath)
+def fileName = file.getName()
+def baseName = fileName.contains(&quot;.&quot;) ? fileName.substring(0, fileName.lastIndexOf(&apos;.&apos;)) : fileName
+def extension = fileName.contains(&quot;.&quot;) ? fileName.substring(fileName.lastIndexOf(&apos;.&apos;)) : &quot;&quot;
+def newFileName = &quot;${baseName}_${timestampStr}${extension}&quot;
+
+// Store variables for use in HTTP requests
+vars.put(&quot;dynamicFileName&quot;, newFileName)
+vars.put(&quot;fullUploadPath&quot;, &quot;/Core.User.Repository/mineadmin001/TempUpload/${newFileName}&quot;)
+
+// Log for debugging
+log.info(&quot;=== Generated Test Data ===&quot;)
+log.info(&quot;Notification Timestamp: ${notificationTime}&quot;)
+log.info(&quot;Information Timestamp: ${informationTime}&quot;)
+log.info(&quot;Difference (ms): ${informationTime - notificationTime}&quot;)
+log.info(&quot;Original File: ${uploadFilePath}&quot;)
+log.info(&quot;Dynamic Filename: ${newFileName}&quot;)
+log.info(&quot;Full Upload Path: ${vars.get(&apos;fullUploadPath&apos;)}&quot;)</stringProp>
+          <stringProp name="scriptLanguage">groovy</stringProp>
+        </JSR223PreProcessor>
+        <hashTree/>
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+      </hashTree>
+      <ResultCollector guiclass="SummaryReport" testclass="ResultCollector" testname="Summary Report" enabled="true">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ResultCollector guiclass="TableVisualizer" testclass="ResultCollector" testname="View Results in Table" enabled="true">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>

@@ -11,6 +11,7 @@ jmeter-*.jar
 *.jtl
 *.csv.bak
 *.html
+*.htm
 results/
 reports/
 
@@ -64,3 +65,34 @@ logs/
 # Temporary files
 .tmp
 *.tmp
+
+# LoadRunner / VuGen recording artifacts
+**/data/snapshot_*.xml
+**/data/*.inf
+**/data/*_RequestHeader.txt
+**/data/*_ResponseHeader.txt
+**/data/*_RequestBody.txt
+**/data/lrc_*
+**/data/HostNames.dat
+**/data/IPAddress.ini
+**/data/port_mapping.dat
+**/data/processes_dump_*.txt
+**/data/RecordingLog.txt
+**/data/CodeGenerationLog.txt
+**/data/cross_correlation_parameters.txt
+**/data/record_summary_settings.ini
+*.db
+*.har
+*.bak
+ReplaySummaryReport.xml
+ScriptUploadMetadata.xml
+Bookmarks.xml
+Breakpoints.xml
+UserTasks.xml
+OutputColoringDatabase.json
+data.zip
+mdrv_cmd.txt
+
+# LoadRunner script recording data and run results (all generated)
+**/result*/
+scripts/BP2/cas_test_2_create stockpile/data/
